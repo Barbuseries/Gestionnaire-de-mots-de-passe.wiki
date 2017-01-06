@@ -1,3 +1,5 @@
+# yapm
+
 ## Use case ##
 
 Before showing you how to use the program, we must start by agreeing

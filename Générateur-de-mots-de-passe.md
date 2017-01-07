@@ -52,6 +52,6 @@ Note that you are warned the password is not safe.
 		   python GenerateurMdp.py --testPassword
 		   Password:
 
-> Your password marks are 4.26/5.0 for the entropy, 5.0/5.0 for the dictionnary attack which gives 4.63/5.0 as a total. Keep in mind that those marks don't depend of the length of your password neither of the range of characters you choosed.
+> Your password marks are 4.22/5.0 for the entropy, 5.0/5.0 for the dictionnary attack which gives 4.61/5.0 as a total. Keep in mind that those marks don't depend of the length of your password neither of the range of characters you choosed.
 
 That's it!

@@ -24,7 +24,9 @@ Parameters you must supply are written as
 
 		   <parameter>
 
+By default a password with a length of 12 will be created. It will use every characters available (822)
 
-
+		   python GenerateurMdp.py
+> Here is the best password we found with the given conditions : "ŉǪ̇ʃˎǁƗĻ[˥Ǳˆ". His mark is 4.99992692/5.0
 
 That's it!

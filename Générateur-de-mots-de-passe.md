@@ -6,10 +6,10 @@ On the other hand some options can set a password easier in order to use it with
 
 In some case you can provide a password to the program in order to test it.
 The program will give some grades from 0 to 5. Getting 5/5 means that your password is safe.
-The grades given will be relative to the password meaning that even if a password with ZERF.RG.zr;g;er;gzREF
+The grades given will be relative to the password, meaning that even if a password is short he can have a good grade (the scale adapts itself to the length of the password) Keep in mind that a bigger password is usually safer than a short one.
 
 The program can use 822 different characters to build a password of any length. 
-It also uses a dictionnary of 6168039 common words and passwords to check if a password is not to easy to find.
+It also uses a dictionnary of 6168039 common words and passwords to check if a password is not too easy to find.
 
 
 
@@ -23,6 +23,7 @@ more options).
 Parameters you must supply are written as
 
 		   <parameter>
+
 
 
 
